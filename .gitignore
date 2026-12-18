@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and tool folders
+.vscode/
+.idea/
+
+# Old project backup
+V7 backup/
