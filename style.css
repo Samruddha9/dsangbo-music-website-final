@@ -1444,3 +1444,10 @@ color:var(--gold-light);
  from{transform:translateX(0)}
  to{transform:translateX(-50%)}
 }
+
+/* Instagram icon — subtle emphasis */
+.social-icons a{font-size:30px;min-height:40px;transition:color .25s ease,transform .25s ease,filter .3s ease}
+.social-icons a i{transition:transform .3s cubic-bezier(.22,.61,.36,1),filter .3s ease}
+.social-icons a:hover i,.social-icons a:focus-visible i{transform:scale(1.12);filter:drop-shadow(0 0 7px rgba(212,94,154,.55))}
+@media(max-width:600px){.social-icons a{font-size:28px}}
+@media(prefers-reduced-motion:reduce){.social-icons a,.social-icons a i{transition:none}.social-icons a:hover i,.social-icons a:focus-visible i{transform:none;filter:none}}
